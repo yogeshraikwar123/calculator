@@ -1,0 +1,147 @@
+*{ 
+   box-sizing:border-box;
+    font-family:arial,sans-serif;
+    margin:0;
+    padding:0;
+}
+body{ 
+    background:grey;
+    min-height:100vh;
+}
+h1{ text-align:center;
+    color: #fff8dc;
+    letter-spacing: 4px;
+    text-shadow: 0px 0px 15px gold;
+    font-size:32px;
+    background-color:black;
+    width: 800px;
+    margin:20px auto;
+    text-align: center;
+}
+#display{ 
+    grid-column:span 4; 
+    height: 75px;
+    
+    font-size: 30px;
+    
+
+}
+.calcy{
+    display:grid;
+    grid-template-columns: repeat(4,70px);
+    gap: 20px;
+    padding: 25px;
+    justify-content: center;
+    width:350px;
+    border-radius: 30px;
+    margin:50px auto;
+
+} 
+button {
+    height:70px;
+    font-size: 28px;
+    cursor:pointer;
+    border-radius:25PX;
+    width:70px;
+    border:none;
+}
+
+.calcy{ 
+    
+   background: rgba(255,255,255,0.08);
+    
+    border:2px solid rgba(255,255,255,0.1);
+}
+#display{ 
+    border-radius: 12px;
+   background:#111827;
+font-size: 34px;
+    color:#00ff99;
+text-align: right;
+border:none;
+outline:none;
+padding-right: 15px;
+box-shadow: 0 0 20px white;
+font-weight:bold;
+}
+button{
+    cursor: pointer;
+    color:white;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.4);
+    background-color:#222;
+    
+}
+button:hover{
+    background-color: #d6d6d6;
+/* transform:scale(1.05); */
+}
+
+
+.zero{ 
+    grid-column: span 2;
+    width: 150px;
+}
+.plus{ 
+    grid-column: span 2;
+    width: 150px;
+}
+.calcy{
+    display:grid;
+
+}
+.equals{ 
+    background-color: #00ff99;
+    color: black;
+    width: 150px;
+
+}
+
+
+.CLEAR{ 
+    background-color: #ff4d4d;
+    color: black;
+    width: 150px;
+    gap: 20px;
+}
+.plus{ 
+    background-color: #cadf0a;
+    color: black;
+    width: 150px;
+    gap: 20px;
+}
+.substraction{ 
+    background-color: #f16c0d;
+    color: black;
+    
+    gap: 20px;
+}
+.multiply{ 
+    background-color: #ee5c08;
+    color: black;
+    
+    gap: 20px;
+}
+.divide{ 
+    background-color: #dc7909;
+    color: black;
+    
+    gap: 20px;
+}
+.clear{ 
+    background-color: #5db8f8;
+    color: rgb(1, 7, 9);
+    
+    gap: 20px;
+}
+.zero{ 
+    background-color: #808281;
+    color: rgb(1, 7, 9);
+    
+    gap: 20px;
+}
+.button{ 
+    background-color: #eff75a;
+    color: rgb(1, 7, 9);
+    
+    gap: 20px;
+}
